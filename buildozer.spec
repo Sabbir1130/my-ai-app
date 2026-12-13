@@ -9,4 +9,5 @@ requirements = python3, kivy, cython
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET
-android.build_tools = 34.0.0
+android.sdk = 33
+android.build_tools = 33.0.0
